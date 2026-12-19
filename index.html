@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Pot — Easy Homemade Recipes &amp; Clear Instructions</title>
+  <meta
+    name="description"
+    content="Discover simple, delicious homemade recipes for breakfast, lunch, dinner, snacks, and desserts with clear step-by-step cooking instructions."
+  />
+
+  <!-- Warm, readable editorial typography (with clean system fallbacks offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Keyboard accessibility: lets users jump straight past the navigation bar -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Site Header & Primary Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-nav="home" aria-label="Recipe Pot home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+            <path
+              d="M5 13h18v5.5a6.5 6.5 0 0 1-6.5 6.5h-5A6.5 6.5 0 0 1 5 18.5V13Z"
+              fill="currentColor"
+            />
+            <rect x="2" y="12.5" width="4" height="2.6" rx="1.3" fill="currentColor" />
+            <rect x="22" y="12.5" width="4" height="2.6" rx="1.3" fill="currentColor" />
+            <path
+              d="M10.5 9.5c0-1.5 1.2-2.2 1.2-3.5M14.5 9.5c0-1.5 1.2-2.2 1.2-3.5M18 9.5c0-1.3 1-1.9 1-3"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">Recipe Pot</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+          <li><a href="#featured" class="nav-link" data-nav="featured">Featured</a></li>
+          <li><a href="#recipes" class="nav-link" data-nav="recipes">All Recipes</a></li>
+          <li><a href="#categories" class="nav-link" data-nav="categories">Categories</a></li>
+          <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ==================== HOME & BROWSE VIEW ==================== -->
+    <div id="home-view" class="view">
+      <!-- Hero Section -->
+      <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Simple homemade cooking</p>
+            <h1 id="hero-heading" class="hero-title">
+              Warm, easy meals made for everyday kitchens.
+            </h1>
+            <p class="hero-lead">
+              Browse comforting breakfasts, fresh lunches, cozy weeknight dinners,
+              quick snacks, and sweet treats—each with clear ingredients and
+              step-by-step instructions you can actually follow.
+            </p>
+
+            <!-- Hero Search Form -->
+            <form class="hero-search" id="hero-search-form" role="search">
+              <label for="hero-search-input" class="visually-hidden">
+                Search recipes by name or ingredient
+              </label>
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" />
+                </svg>
+              </span>
+              <input
+                type="search"
+                id="hero-search-input"
+                class="hero-search-input"
+                placeholder="Try &ldquo;garlic&rdquo;, &ldquo;pasta&rdquo;, &ldquo;oats&rdquo;, or &ldquo;apple&rdquo;..."
+                autocomplete="off"
+              />
+              <button type="submit" class="btn btn-primary hero-search-btn">
+                Search
+              </button>
+            </form>
+
+            <div class="hero-actions">
+              <a href="#recipes" class="btn btn-secondary" data-nav="recipes">
+                Browse all recipes
+              </a>
+              <span class="hero-meta" id="hero-recipe-count">10 tested recipes</span>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-frame">
+              <img
+                src="images/hero-kitchen.jpg"
+                alt="Overhead view of a warm wooden kitchen table set with a simmering ceramic pot, fresh cherry tomatoes, crusty sourdough bread, herbs, garlic, and olive oil."
+                class="hero-image"
+                width="1200"
+                height="900"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Category Shortcuts -->
+      <section class="category-strip" id="categories" aria-labelledby="categories-heading">
+        <div class="container">
+          <div class="section-heading-row">
+            <div>
+              <p class="section-kicker">Jump to a meal</p>
+              <h2 id="categories-heading" class="section-title">Browse by category</h2>
+            </div>
+          </div>
+          <div class="category-cards" id="category-shortcut-grid">
+            <!-- Populated dynamically from RECIPE_CATEGORIES in js/app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Recipes Section -->
+      <section class="section section-alt" id="featured" aria-labelledby="featured-heading">
+        <div class="container">
+          <div class="section-heading-row">
+            <div>
+              <p class="section-kicker">Cook these first</p>
+              <h2 id="featured-heading" class="section-title">Featured recipes</h2>
+            </div>
+            <p class="section-subtitle">
+              Our most comforting, beginner-friendly favorites for any day of the week.
+            </p>
+          </div>
+          <div class="recipe-grid recipe-grid-featured" id="featured-grid">
+            <!-- Populated dynamically from RECIPES in js/app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- All Recipes Browse & Filter Section -->
+      <section class="section" id="recipes" aria-labelledby="recipes-heading">
+        <div class="container">
+          <div class="section-heading-row">
+            <div>
+              <p class="section-kicker">The full collection</p>
+              <h2 id="recipes-heading" class="section-title">Explore all recipes</h2>
+            </div>
+            <p class="results-summary" id="results-count" aria-live="polite">
+              Showing all 10 recipes
+            </p>
+          </div>
+
+          <!-- Search + Category Filter Toolbar -->
+          <div class="filter-toolbar" role="region" aria-label="Search and filter recipes">
+            <div class="search-field-wrap">
+              <label for="recipe-search" class="visually-hidden">
+                Filter recipes by name or ingredient
+              </label>
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" />
+                </svg>
+              </span>
+              <input
+                type="search"
+                id="recipe-search"
+                class="search-input"
+                placeholder="Search recipe names or ingredients..."
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="clear-search-btn"
+                class="clear-search-btn"
+                aria-label="Clear search text"
+                hidden
+              >
+                &times;
+              </button>
+            </div>
+
+            <div class="filter-pills" id="category-filters" role="group" aria-label="Filter by category">
+              <!-- Populated dynamically by js/app.js -->
+            </div>
+          </div>
+
+          <!-- Recipe Card Grid -->
+          <div class="recipe-grid" id="recipe-grid">
+            <!-- Populated dynamically by js/app.js -->
+          </div>
+
+          <!-- Friendly Empty State -->
+          <div class="empty-state" id="empty-state" hidden>
+            <div class="empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="21" cy="21" r="12" />
+                <path d="m30 30 9 9" />
+                <path d="M17 21h8" />
+              </svg>
+            </div>
+            <h3 class="empty-title">No matching recipes found</h3>
+            <p class="empty-text" id="empty-message">
+              We couldn&rsquo;t find any recipes matching your current search or category filter. Try a broader ingredient like &ldquo;garlic&rdquo;, &ldquo;oats&rdquo;, or &ldquo;lemon&rdquo;.
+            </p>
+            <button type="button" class="btn btn-primary" id="reset-filters-btn">
+              Show all recipes
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Warm About Band -->
+      <section class="section about-section" id="about" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <div>
+            <p class="section-kicker">About Recipe Pot</p>
+            <h2 id="about-heading" class="section-title">
+              Simple food, written clearly.
+            </h2>
+            <p class="about-text">
+              Cooking at home shouldn&rsquo;t mean scrolling past ten paragraphs to find
+              how long to bake the chicken. Every recipe here puts prep time, cook time,
+              servings, and ingredients right where you need them—with practical tips to
+              help you cook with confidence.
+            </p>
+          </div>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-number">5</span>
+              <span class="highlight-label">Everyday meal categories</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-number">10</span>
+              <span class="highlight-label">Step-by-step recipes</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-number">0</span>
+              <span class="highlight-label">Accounts or pop-ups needed</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== RECIPE DETAIL VIEW ==================== -->
+    <div id="detail-view" class="view detail-view" hidden>
+      <div class="container detail-container">
+        <div class="detail-top-bar">
+          <button type="button" class="btn btn-back" id="back-to-list-btn">
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 12H5" />
+                <path d="m12 19-7-7 7-7" />
+              </svg>
+            </span>
+            Back to recipes
+          </button>
+
+          <button type="button" class="btn btn-ghost print-btn" id="print-recipe-btn">
+            <span aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9V2h12v7" />
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                <rect x="6" y="14" width="12" height="8" />
+              </svg>
+            </span>
+            Print recipe
+          </button>
+        </div>
+
+        <article id="recipe-detail-content" class="recipe-detail">
+          <!-- Populated dynamically by js/app.js -->
+        </article>
+
+        <section class="related-section" id="related-section" aria-labelledby="related-heading">
+          <h2 id="related-heading" class="section-title">You might also like</h2>
+          <div class="recipe-grid" id="related-grid">
+            <!-- Populated dynamically by js/app.js -->
+          </div>
+        </section>
+
+        <div class="detail-bottom-nav">
+          <button type="button" class="btn btn-secondary" id="back-to-list-bottom-btn">
+            &larr; Return to recipe list
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-brand-link" data-nav="home">
+          <span class="brand-text">Recipe Pot</span>
+        </a>
+        <p class="footer-note">
+          Easy, welcoming meals for everyday home cooks. Built with plain HTML, CSS, and JavaScript.
+        </p>
+      </div>
+      <div class="footer-links">
+        <h3 class="footer-heading">Explore</h3>
+        <ul>
+          <li><a href="#featured" data-nav="featured">Featured Recipes</a></li>
+          <li><a href="#recipes" data-nav="recipes">All Recipes</a></li>
+          <li><a href="#categories" data-nav="categories">Categories</a></li>
+          <li><a href="#about" data-nav="about">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h3 class="footer-heading">Categories</h3>
+        <ul id="footer-category-links">
+          <!-- Populated dynamically by js/app.js -->
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year"></span> Recipe Pot. Made for easy cooking.</p>
+    </div>
+  </footer>
+
+  <!-- Load recipe data first, then app logic (works both locally via file:// and on any server) -->
+  <script src="js/recipes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

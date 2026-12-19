@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustrated warm apple cinnamon crumble baking dish with vanilla ice cream scoop">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2e7d8"/>
+      <stop offset="100%" stop-color="#decab2"/>
+    </linearGradient>
+    <linearGradient id="dish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c36b47"/>
+      <stop offset="100%" stop-color="#964728"/>
+    </linearGradient>
+    <radialGradient id="crumble" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#dfb066"/>
+      <stop offset="70%" stop-color="#b97d36"/>
+      <stop offset="100%" stop-color="#8c541f"/>
+    </radialGradient>
+    <radialGradient id="icecream" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fffef9"/>
+      <stop offset="80%" stop-color="#f6ebda"/>
+      <stop offset="100%" stop-color="#e5d5bc"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#4e301d" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Linen napkin underneath -->
+  <rect x="112" y="130" width="576" height="350" rx="18" fill="#f7f1e6" transform="rotate(-3 400 305)"/>
+  <!-- Handles -->
+  <rect x="116" y="252" width="44" height="96" rx="22" fill="url(#dish)" filter="url(#shadow)"/>
+  <rect x="640" y="252" width="44" height="96" rx="22" fill="url(#dish)" filter="url(#shadow)"/>
+  <!-- Stoneware baking dish -->
+  <rect x="148" y="122" width="504" height="356" rx="46" fill="url(#dish)" filter="url(#shadow)"/>
+  <!-- Bubbling cinnamon apple filling peeking at edges -->
+  <rect x="174" y="148" width="452" height="304" rx="34" fill="#8b3b1e"/>
+  <circle cx="212" cy="186" r="24" fill="#b85426"/>
+  <circle cx="582" cy="188" r="26" fill="#b85426"/>
+  <circle cx="590" cy="410" r="24" fill="#a84920"/>
+  <circle cx="214" cy="412" r="26" fill="#a84920"/>
+  <!-- Golden oat streusel topping -->
+  <rect x="184" y="158" width="432" height="284" rx="30" fill="url(#crumble)"/>
+  <g fill="#f0cb82" opacity="0.72">
+    <circle cx="236" cy="204" r="20"/><circle cx="288" cy="196" r="18"/><circle cx="348" cy="212" r="22"/>
+    <circle cx="426" cy="198" r="19"/><circle cx="496" cy="214" r="22"/><circle cx="556" cy="202" r="18"/>
+    <circle cx="242" cy="276" r="22"/><circle cx="298" cy="264" r="19"/><circle cx="526" cy="274" r="21"/>
+    <circle cx="568" cy="316" r="18"/><circle cx="238" cy="356" r="21"/><circle cx="312" cy="378" r="22"/>
+    <circle cx="386" cy="396" r="20"/><circle cx="468" cy="382" r="23"/><circle cx="546" cy="372" r="20"/>
+  </g>
+  <g fill="#7d4619" opacity="0.52">
+    <circle cx="268" cy="236" r="12"/><circle cx="328" cy="242" r="10"/><circle cx="508" cy="244" r="12"/>
+    <circle cx="272" cy="328" r="11"/><circle cx="344" cy="342" r="13"/><circle cx="502" cy="336" r="12"/>
+    <circle cx="426" cy="364" r="10"/><circle cx="554" cy="252" r="9"/>
+  </g>
+  <!-- Melting vanilla ice cream scoop -->
+  <ellipse cx="412" cy="306" rx="92" ry="74" fill="#fffaf0" opacity="0.55"/>
+  <circle cx="406" cy="296" r="68" fill="url(#icecream)" filter="url(#shadow)"/>
+  <g fill="#8c6d4e" opacity="0.55">
+    <circle cx="384" cy="276" r="2.2"/><circle cx="422" cy="284" r="2"/><circle cx="398" cy="314" r="2.2"/>
+    <circle cx="432" cy="310" r="1.8"/><circle cx="378" cy="306" r="1.8"/>
+  </g>
+  <!-- Cinnamon stick accent -->
+  <rect x="524" y="428" width="118" height="20" rx="8" fill="#7d4222" transform="rotate(-18 583 438)" filter="url(#shadow)"/>
+  <rect x="526" y="432" width="114" height="6" rx="3" fill="#9c5b34" transform="rotate(-18 583 438)"/>
+</svg>

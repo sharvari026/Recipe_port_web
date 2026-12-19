@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustrated overhead cast-iron skillet with lemon garlic herb chicken and crispy potatoes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8dfd2"/>
+      <stop offset="100%" stop-color="#d5c4ae"/>
+    </linearGradient>
+    <radialGradient id="skillet" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#413d3a"/>
+      <stop offset="82%" stop-color="#2b2724"/>
+      <stop offset="100%" stop-color="#1d1a18"/>
+    </radialGradient>
+    <radialGradient id="chicken" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#dc9648"/>
+      <stop offset="65%" stop-color="#b86b27"/>
+      <stop offset="100%" stop-color="#8b4616"/>
+    </radialGradient>
+    <radialGradient id="potato" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#f2cf7e"/>
+      <stop offset="100%" stop-color="#c9933c"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2e231a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Cast iron handle -->
+  <path d="M585 268 L745 256 C764 254 768 344 745 344 L585 332 Z" fill="#2b2724" filter="url(#shadow)"/>
+  <ellipse cx="722" cy="300" rx="14" ry="11" fill="#dcd0bf"/>
+  <!-- Skillet body -->
+  <circle cx="380" cy="300" r="236" fill="url(#skillet)" filter="url(#shadow)"/>
+  <circle cx="380" cy="300" r="212" fill="#4f3b26"/>
+  <circle cx="380" cy="300" r="204" fill="#634525" opacity="0.65"/>
+  <!-- Crispy baby potatoes -->
+  <g fill="url(#potato)" stroke="#9e6d24" stroke-width="2">
+    <ellipse cx="268" cy="196" rx="34" ry="26" transform="rotate(-18 268 196)"/>
+    <ellipse cx="480" cy="194" rx="36" ry="26" transform="rotate(22 480 194)"/>
+    <ellipse cx="526" cy="276" rx="30" ry="24" transform="rotate(-12 526 276)"/>
+    <ellipse cx="496" cy="398" rx="34" ry="26" transform="rotate(-24 496 398)"/>
+    <ellipse cx="256" cy="394" rx="36" ry="27" transform="rotate(14 256 394)"/>
+    <ellipse cx="382" cy="442" rx="34" ry="24" transform="rotate(6 382 442)"/>
+    <ellipse cx="220" cy="296" rx="30" ry="24" transform="rotate(-28 220 296)"/>
+  </g>
+  <!-- Roasted lemon slices -->
+  <g>
+    <circle cx="386" cy="168" r="40" fill="#e9bc3b"/>
+    <circle cx="386" cy="168" r="32" fill="#fff3c9"/>
+    <circle cx="386" cy="168" r="27" fill="#f7d25b"/>
+    <path d="M386 141 L386 195 M359 168 L413 168 M367 149 L405 187 M367 187 L405 149" stroke="#fff3c9" stroke-width="3"/>
+    <circle cx="468" cy="342" r="36" fill="#e9bc3b"/>
+    <circle cx="468" cy="342" r="28" fill="#fff3c9"/>
+    <circle cx="468" cy="342" r="23" fill="#f7d25b"/>
+    <path d="M468 319 L468 365 M445 342 L491 342" stroke="#fff3c9" stroke-width="3"/>
+  </g>
+  <!-- Chicken thighs -->
+  <g filter="url(#shadow)">
+    <path d="M266 254 C252 212 318 192 362 216 C398 236 402 292 366 320 C328 348 278 308 266 254 Z" fill="url(#chicken)"/>
+    <path d="M396 244 C412 204 476 210 500 248 C524 286 496 336 446 338 C398 340 378 286 396 244 Z" fill="url(#chicken)"/>
+    <path d="M294 344 C312 308 378 308 408 344 C432 374 416 424 366 426 C318 428 274 382 294 344 Z" fill="url(#chicken)"/>
+  </g>
+  <!-- Crispy skin highlights -->
+  <g fill="#f3c57b" opacity="0.45">
+    <ellipse cx="322" cy="242" rx="22" ry="12" transform="rotate(-18 322 242)"/>
+    <ellipse cx="446" cy="258" rx="24" ry="12" transform="rotate(14 446 258)"/>
+    <ellipse cx="348" cy="356" rx="22" ry="12" transform="rotate(-10 348 356)"/>
+  </g>
+  <!-- Rosemary sprigs -->
+  <g stroke="#46683a" stroke-width="4" stroke-linecap="round">
+    <line x1="256" y1="316" x2="366" y2="288"/>
+    <line x1="406" y1="226" x2="486" y2="176"/>
+  </g>
+  <g stroke="#5b844c" stroke-width="5" stroke-linecap="round">
+    <path d="M276 310 L264 294 M296 306 L284 290 M316 300 L306 284 M336 294 L328 278"/>
+    <path d="M286 310 L294 326 M312 302 L322 318 M338 296 L348 310"/>
+    <path d="M426 212 L422 194 M446 200 L442 182 M466 188 L462 170"/>
+  </g>
+</svg>
